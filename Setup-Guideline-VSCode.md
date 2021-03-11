@@ -38,7 +38,7 @@ In the case you chose **conda**, create the environment as described in the READ
 ### Install Dependecies
 Check if the Virtual Environment is activated
 
-![image](images/terminal.PNG)
+![image](images/terminal.png)
 
 Then you can install all dependencies as described in the README.
 
