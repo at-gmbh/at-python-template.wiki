@@ -2,7 +2,7 @@ Firstly make sure that you have installed the [Python extension for VSCode](http
 
 Now follow the instructions written in the [README](https://github.com/at-gmbh/at-python-template/blob/master/README.md). Make sure to choose VSCode as your code editor. If you accidentally chose the wrong setting, you must repeat the whole process again.
 
-![image](images/choose_vscode.png)
+![image](images/choose_vscode.PNG)
 
 Now open VSCode and navigate to the freshly created folder structure (either open VSCode directly in the corresponding folder or browse to the directory).
 
