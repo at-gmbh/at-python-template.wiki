@@ -23,7 +23,7 @@ This will set the "_python.pythonPath_" setting in the _settings.json_ file in t
 
 ![image](images/settings.PNG)
 
-Open a new Terminal in the virtual Environment In VSCode you can press _Ctrl_+_Shift_+_P_  and enter _Terminal: Create New Integrated Terminal
+Open a new Terminal in the virtual Environment In VSCode you can press _Ctrl_+_Shift_+_P_  and enter _Terminal: Create New Integrated Terminal_
 
 ![image](images/terminal.png)
 
