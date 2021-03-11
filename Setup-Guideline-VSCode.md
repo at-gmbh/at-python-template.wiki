@@ -23,8 +23,9 @@ This will set the "_python.pythonPath_" setting in the _settings.json_ file in t
 
 ![image](images/settings.PNG)
 
-Open a new Terminal in the virtual Environment In VSCode you can press _Ctrl_+_Shift_+_P_  and enter _Terminal: Create New Integrated Terminal_ 
+Open a new Terminal in the virtual Environment In VSCode you can press _Ctrl_+_Shift_+_P_  and enter _Terminal: Create New Integrated Terminal
 
+![image](images/terminal.png)
 
 ### Conda SetUp
 In the case you chose **conda**, create the environment as described in the README. The name “guide” will be replaced by the name of your project.
@@ -36,9 +37,7 @@ In the case you chose **conda**, create the environment as described in the READ
 ![image](images/conda_create_env.PNG)
 
 ### Install Dependecies
-Check if the Virtual Environment is activated
-
-![image](images/terminal.png)
+Check if the Virtual Environment is activated.
 
 Then you can install all dependencies as described in the README.
 
