@@ -16,12 +16,12 @@ If you chose to use “**pip**” as your package manager **create a new virtual
 
 As next step you have to ensure that VSCode uses the proper Python interpreter and environment (the one you just created). To ensure this there are two options. The first one is to open a .py file and click on the interpreter button at the bottom left. Then select the correct interpreter (should contain the name of your virtual/conda environment, in the picture a conda environment is used, for a virtual environment only the name is different) from the options displayed in the search bar.
 
-![image](images/interpreter.png)
-![image](images/pythonpath.png)
+![image](images/interpreter.PNG)
+![image](images/pythonpath.PNG)
 
 This will set the "_python.pythonPath_" setting in the _settings.json_ file in the _.vscode_ folder. The second option would be to set this manually by copying the same path into the _settings.json_.
 
-![image](images/settings.png)
+![image](images/settings.PNG)
 
 Open a new Terminal in the virtual Environment In VSCode you can press _Ctrl_+_Shift_+_P_  and enter _Terminal: Create New Integrated Terminal_ 
 
@@ -33,12 +33,12 @@ In the case you chose **conda**, create the environment as described in the READ
 
 `conda activate <env_name>`
 
-![image](images/conda_create_env.png)
+![image](images/conda_create_env.PNG)
 
 ### Install Dependecies
 Check if the Virtual Environment is activated
 
-![image](images/terminal.png)
+![image](images/terminal.PNG)
 
 Then you can install all dependencies as described in the README.
 
@@ -79,7 +79,7 @@ If you prefer to run all your Notebooks from a separate environment, you have to
 
 **Second option:** Make your project specific virtual/conda environment available as a separate kernel by running (replace pip with conda if you use a virtual environment):
 
-![image](images/ipython.png)
+![image](images/ipython.PNG)
 
 Please substitute your environment name for “guide”.
 
