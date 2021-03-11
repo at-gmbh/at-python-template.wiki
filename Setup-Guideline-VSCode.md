@@ -52,7 +52,7 @@ As next step you should run the tests to ensure everything went right. To do tha
 
 `python setup.py testcov`
 
-![image](images/tests.png)
+![image](images/tests.PNG)
 
 ### Test Discovery with VSCode
 The second one is to run them by using the **Test Discovery** and Test Interface of VSCode. For VSCode to be able to discover the tests and accordingly use these tools you **have to make your code available as a package**.
