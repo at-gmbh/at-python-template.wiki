@@ -2,7 +2,7 @@ Firstly open the [Github repository](https://github.com/at-gmbh/at-python-templa
 
 Now follow the instructions written in the README. Make sure to choose PyCharm as your code editor. If you accidentally chose the wrong setting, you have to repeat the whole process again.
 
-![image](images/choose_pycharm.png)
+![image](images/choose_pycharm.PNG)
 
 Open the directory of your project in PyCharm, go to the settings of your project and therein the "Python Interpreter" tab .
 
